@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-surface text-ink antialiased;
+  background-image:
+    radial-gradient(circle at top left, rgba(251, 191, 36, 0.35), transparent 30%),
+    radial-gradient(circle at top right, rgba(217, 119, 6, 0.18), transparent 24%),
+    linear-gradient(180deg, #f8f5ef 0%, #f2ede5 100%);
+}
+
+* {
+  scrollbar-width: thin;
+}
+
+.panel {
+  @apply rounded-[28px] border border-white/60 bg-white/75 shadow-panel backdrop-blur-xl;
+}
+
+.field {
+  @apply w-full rounded-2xl border border-stone-200 bg-white/90 px-4 py-3 text-sm outline-none transition focus:border-amber-500 focus:ring-2 focus:ring-amber-200;
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-2xl bg-amber-500 px-4 py-3 text-sm font-semibold text-stone-950 transition hover:bg-amber-400;
+}
+
+.button-secondary {
+  @apply inline-flex items-center justify-center rounded-2xl border border-stone-200 bg-white px-4 py-3 text-sm font-semibold text-stone-700 transition hover:bg-stone-50;
+}
+
+.fade-in {
+  animation: appear 0.5s ease forwards;
+}
